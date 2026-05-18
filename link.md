@@ -1,1 +1,1 @@
-https://github.com/sammuelmsaraiva/lab10
+https://github.com/sammuelmsaraiva/lab10.git
